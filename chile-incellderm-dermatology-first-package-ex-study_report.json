@@ -852,5 +852,9 @@
       ],
       "conclusion": "Cette étude confirme que le Dermatology First Package EX d'INCELLDERM possède un potentiel significatif sur le marché chilien, porté par de fortes perceptions de sécurité, de pureté et d'efficacité spécifique des peptides. Le taux élevé de sélection pour le Palmitoyl Pentapeptide-4 et le Madecassoside valide le positionnement anti-âge botanique. Cependant, des défis subsistent dans l'optimisation de la texture sensorielle et dans le dépassement du scepticisme concernant les affirmations marketing et la vitesse des résultats. En affinant les stratégies de communication pour mettre en avant les preuves cliniques et en améliorant l'absorption de la formulation pour les microclimats secs, RIMAN peut améliorer son Score Net de Promoteurs et consolider sa position en tant que marque leader de dermatologie coréenne en Amérique latine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
